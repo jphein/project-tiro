@@ -10,6 +10,10 @@
 
 ---
 
+> **📌 Frozen hackathon submission.** This repository is preserved as the original hackathon build ([Built with Opus 4.6: a Claude Code Hackathon](https://cerebralvalley.ai/e/claude-code-hackathon), Feb 10–16 2026) in its post-hackathon, MIT-licensed form, and is no longer developed. **Tiro's active development continues at [esagduyu/tiro](https://github.com/esagduyu/tiro)**, which carries the full history forward from the 0.2.0 security & integrity release onward.
+
+---
+
 Tiro saves web pages and email newsletters as clean markdown on your machine, enriches them with AI-extracted tags, entities, and summaries, and uses Claude Opus 4.6 for deep cross-document reasoning — daily digests that find contradictions between sources, trust analysis on demand, and learned reading preferences that adapt to you.
 
 Named after [Cicero's freedman](https://en.wikipedia.org/wiki/Marcus_Tullius_Tiro) who preserved and organized his master's works for posterity, Tiro does the same for your digital knowledge.
